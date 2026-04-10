@@ -2,6 +2,8 @@
 
 ### Completed by Sabarinathan (Flutter Developer)
 
+📥 [Download the Production APK here (`nuraemobility_websocket_task.apk`)](https://github.com/Sabarinathan-R/nuraemobility_tasl/raw/main/nuraemobility_websocket_task.apk)
+
 This Flutter application interacts with the provided API and WebSocket endpoints to send 30 messages, handle dropped responses, and print output strictly in monotonic sequence.
 
 ## Approach
